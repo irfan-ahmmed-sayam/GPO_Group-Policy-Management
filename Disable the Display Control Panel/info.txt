@@ -1,0 +1,15 @@
+✅ Policy apply করার ফলে সুবিধা (Disable Display Control Panel)
+
+User এখন Display settings (resolution, brightness, theme) change করতে পারবে না, তাই system configuration stable থাকে।
+Unauthorized change বন্ধ হওয়ায় desktop layout consistency maintain হয়।
+IT admin সহজে central control & management করতে পারে।
+Accidentally misconfiguration হওয়ার chance কমে যায়।
+Overall support issue (display problem) অনেক কমে যায়।
+
+🌍 Real life এ কেন এই policy ব্যবহার করা হয়
+
+Office environment এ users যাতে display settings change করে system disturb না করতে পারে।
+School / computer lab এ সব PC তে same display setup maintain করার জন্য।
+Public PC (library, cyber cafe, kiosk) এ misuse prevent করার জন্য।
+Organization এ IT team যেন centrally control রাখতে পারে।
+Unnecessary troubleshooting কমানোর জন্য এবং system stability রাখার জন্য।

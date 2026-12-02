@@ -1,0 +1,5 @@
+সুবিধা 
+এটার কারণে security awareness increase হয় এবং unauthorized users সহজে system misuse করতে পারে না। Company policy compliance নিশ্চিত হয় এবং users আগে থেকেই legal warning পেয়ে যায়। এটা internal security level আরও strong করে তোলে।
+
+Real-life usage :
+Real life-এ banks, corporate offices, government systems-এ এটা ব্যবহার করা হয়। কারণ sensitive data protect করা এবং legal protection নিশ্চিত করা দরকার। এটা insider threat এবং unauthorized access কমাতে help করে। এছাড়া auditing এবং monitoring policy enforce করার জন্যও এটা ব্যবহার করা হয়।

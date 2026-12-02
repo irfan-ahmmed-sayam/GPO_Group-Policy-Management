@@ -1,0 +1,11 @@
+🎯 সুবিধা (Benefits)
+Security increase হয় → attacker সহজে valid username guess করতে পারে না
+Credential guessing attack (like username enumeration) reduce হয়
+Public/shared PC তে privacy maintain হয় (previous users leak হয় না)
+Domain environment এ user identity hide থাকে → corporate security strong হয়
+Brute-force attack এর risk কিছুটা কমে যায় কারণ valid user list exposed হয় না
+🌍 Real-life use
+Office domain PCs যেখানে multiple users কাজ করে
+School/college lab computers
+Public access systems (library, reception PC)
+High-security environment (bank, admin systems)

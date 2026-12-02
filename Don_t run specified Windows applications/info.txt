@@ -1,0 +1,14 @@
+কী সুবিধা পাওয়া যায়?
+
+Security বৃদ্ধি পায়: User যদি CMD, PowerShell বা অন্য কোনো Sensitive Tool চালাতে না পারে, তাহলে System-এর ক্ষতি করার বা Configuration পরিবর্তন করার সম্ভাবনা কমে যায়।
+Administrative Control বাড়ে: Administrator পুরো Domain-এর সকল User-এর উপর Centralizedভাবে Control রাখতে পারে।
+Productivity Improve হয়: User অপ্রয়োজনীয় Application ব্যবহার করে সময় নষ্ট করতে পারে না এবং নিজের কাজের উপর বেশি Focus করতে পারে।
+Standard Environment বজায় থাকে: সব User একই নিয়ম মেনে কাজ করে, ফলে Domain Environment আরও Organized থাকে।
+
+Real-Life Use
+
+এই Policy সাধারণত School Computer Lab, Corporate Office, Government Office, Call Center এবং Training Center-এ ব্যবহার করা হয়। উদাহরণস্বরূপ, কোনো Office-এ যদি Notepad বা CMD-এর প্রয়োজন না থাকে, তাহলে Administrator সেগুলো Block করে দিতে পারে যাতে User শুধুমাত্র Office-এর Approved Software-গুলো ব্যবহার করে।
+
+এক লাইনে Summary:
+
+এই Policy Administrator-কে Domain-এর User-দের Application Usage Control করার ক্ষমতা দেয়, যার ফলে Security, Productivity এবং Overall System Management আরও উন্নত হয়।

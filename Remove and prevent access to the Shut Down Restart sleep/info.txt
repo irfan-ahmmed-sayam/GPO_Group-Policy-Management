@@ -1,0 +1,5 @@
+এর সুবিধা (Benefits):
+এতে system অপ্রয়োজনীয়ভাবে বন্ধ হওয়া বা restart হওয়া বন্ধ হয়, যার ফলে কাজের সময় interruption কমে যায় এবং PC/server বেশি stable থাকে।
+
+Real life ব্যবহার (Use case):
+এটা সাধারণত অফিস, school computer lab, server room বা shared PC environment এ ব্যবহার করা হয়, যেখানে admin ছাড়া কেউ system বন্ধ করতে না পারে।

@@ -1,0 +1,23 @@
+Remove the volume control icon ===== remove the vol icon on taskbar
+
+
+🔹 Why we apply this policy (Remove Volume Control Icon):
+"এই পলিসিটা apply করা হয় যাতে system-এর audio settings users সহজে access বা modify করতে না পারে।"
+"Public PC, lab computer বা office environment এ unwanted sound change prevent করার জন্য এটা ব্যবহার করা হয়।"
+"এটা system security এবং control maintain করার জন্য খুব useful।"
+"Users যেন taskbar থেকে volume icon ব্যবহার করে unnecessary changes না করতে পারে সেই জন্য এটা hide করা হয়।"
+"Overall, IT admin দের জন্য system management আরও controlled এবং stable হয়।"
+
+🔹 Benefits of this policy:
+"Taskbar clean এবং minimal থাকে কারণ unnecessary icon hide হয়ে যায়।"
+"Users audio settings modify করতে না পারায় system misuse অনেক কমে যায়।"
+"Office বা lab environment এ discipline এবং control maintain হয়।"
+"Unauthorized sound change বা prank activity prevent করা যায়।"
+"IT administrator দের জন্য centralized control এবং security management সহজ হয়।"
+
+
+Real-Life Use
+Computer Lab: শিক্ষার্থীরা Volume পরিবর্তন করতে পারবে না।
+Office Environment: কর্মচারীরা Shared PC-এর Sound Settings নিয়ে পরিবর্তন করতে পারবে না।
+Kiosk/Public PC: সাধারণ ব্যবহারকারীরা System Settings-এ কম Access পাবে।
+Call Center: নির্দিষ্ট Audio Configuration বজায় রাখা সহজ হবে।

@@ -1,0 +1,17 @@
+✅ Benefits (Policy apply করার পরে কী হলো)
+
+এই Account Lockout Threshold policy apply করার ফলে user যদি ৩ বার ভুল password দেয়, তাহলে account automatically lock হয়ে যায়।
+এর কারণে brute force attack অনেকটা prevent করা যায়।
+Unauthorized user বারবার login attempt করতে পারে না, তাই security level অনেক strong হয়ে যায়।
+Company network এর data protection আরও improve হয়।
+Admin সহজে detect করতে পারে কোন account-এ repeated failed login attempt হয়েছে।
+Overall system security অনেক বেশি stable এবং secure হয়ে যায়।
+
+🌍 Real-life usage (কোথায় use হয়)
+
+Real life-এ এই policy mainly use হয় bank, corporate office, government system, school/college network এ।
+যেখানে Active Directory based system থাকে, সেখানে এটা খুব common।
+Banking system-এ unauthorized login attempt block করার জন্য use করা হয়।
+Company VPN বা remote login system-এ security maintain করতে use হয়।
+Email server বা internal HR system-এ user account protection এর জন্য ব্যবহার হয়।
+Basically যেকোনো place যেখানে user account security important, সেখানে এটা apply করা হয়।

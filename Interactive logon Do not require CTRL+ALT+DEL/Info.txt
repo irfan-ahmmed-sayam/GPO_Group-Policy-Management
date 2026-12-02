@@ -1,0 +1,24 @@
+
+
+
+
+Interactive logon: Do not require CTRL+ALT+DEL = Enabled করার ফলে ইউজারদের লগইন করার আগে আর Ctrl + Alt + Del চাপতে হয় না। তারা সরাসরি Username এবং Password দিয়ে লগইন করতে পারে।  it only work with server
+
+সুবিধাগুলো:
+
+Login Process আরও ফাস্ট এবং সহজ হয়।
+Non-technical User-দের জন্য ব্যবহার করা সহজ হয়।
+Public Kiosk, Reception PC, Digital Signage বা Shared Computer-এ Login Experience Simplify করা যায়।
+User Training-এর প্রয়োজন কমে যায়, কারণ অতিরিক্ত Key Combination মনে রাখতে হয় না।
+Real Life-এ কোম্পানি কেন এটা ব্যবহার করতে পারে?
+1. Kiosk বা Reception System
+
+অনেক কোম্পানির Reception Desk, Information Booth বা Visitor Management System থাকে। সেখানে ইউজারদের Ctrl + Alt + Del চাপার প্রয়োজন না থাকলে সিস্টেম ব্যবহার সহজ হয়।
+
+2. Training Lab বা Computer Lab
+
+যেখানে অনেক নতুন User কম্পিউটার ব্যবহার করে, সেখানে Login Process Simplify করার জন্য এই Policy ব্যবহার করা হতে পারে।
+
+3. Public Access Computer
+
+লাইব্রেরি, স্কুল, বিশ্ববিদ্যালয় বা Customer Service Terminal-এ User Experience সহজ করার জন্য এই Policy Enable করা যেতে পারে।

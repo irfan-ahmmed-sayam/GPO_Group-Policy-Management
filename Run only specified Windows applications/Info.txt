@@ -1,0 +1,40 @@
+🟡 1. Apply করার আগে কী ছিল?
+
+
+User যেকোনো .exe application চালাতে পারে
+Chrome, CMD, PowerShell, Settings, Control Panel—সব open করা যায়
+USB বা download করা software run করা যায়
+System fully open থাকে → কোনো restriction নেই
+
+👉 মানে: PC পুরোপুরি unrestricted / open environment
+
+
+🟢 2. Apply করার পরে কী হলো?
+
+শুধু তুমি যেসব applications allow করবে, শুধু সেগুলোই চলবে
+বাকি সব .exe block হয়ে যাবে
+User নতুন কোনো software চালাতে পারবে না
+Unauthorized apps open করতে গেলে error দেখাবে
+
+👉 মানে: PC becomes controlled / locked environment
+
+
+
+🎯 3. এই policy এর সুবিধা (Benefits)
+
+🔒 Security
+Malware বা unknown software run হতে পারে না
+Virus attack risk অনেক কমে যায়
+🖥️ System Control
+Admin ঠিক করে দেয় user কী ব্যবহার করতে পারবে
+Unauthorized activity বন্ধ হয়
+👨‍🏫 Lab / Office control
+Students বা employees শুধু required software ব্যবহার করে
+📊 Productivity increase
+Facebook, games, unnecessary apps চালানো বন্ধ
+
+
+🌍 4. Real Life এ কোথায় ব্যবহার হয়?
+🏫 School / College Lab
+শুধু exam software বা learning apps allow
+Students অন্য কিছু install/run করতে পারে না

@@ -1,0 +1,39 @@
+Prevent access to registry editing tools == client registry blocked
+
+Before: Users Registry Editor access করে registry settings modify করতে পারত।
+
+After: Registry editing tools block হয়ে গেছে, তাই users আর registry modify করতে পারবে না।
+
+Benefit: System security ও stability বৃদ্ধি পায়, unauthorized changes বন্ধ হয় এবং organization-এর IT policies enforce করা সহজ হয়।
+
+Real-Life Use: Schools, offices, banks, government organizations এবং public computers-এ ব্যাপকভাবে ব্যবহার করা হয়।
+
+
+
+-----------------------------------------------------------------------------------------------------------------------------------
+
+
+
+১. পলিসি করার আগে কী ছিল?
+
+এই policy apply করার আগে users Registry Editor (regedit) open করতে পারত এবং Windows Registry-এর বিভিন্ন settings modify, delete বা create করতে পারত। ভুলবশত বা ইচ্ছাকৃতভাবে registry change করলে system configuration নষ্ট হওয়া, software malfunction করা বা security risk তৈরি হওয়ার সম্ভাবনা ছিল।
+
+২. পলিসি করার পরে কী হলো?
+
+Policy enable করার পরে users আর Registry Editor access করতে পারবে না। কেউ regedit চালানোর চেষ্টা করলে Windows জানিয়ে দেবে যে registry editing tools administrator দ্বারা disabled করা হয়েছে। ফলে registry-তে unauthorized changes করা সম্ভব হবে না।
+
+৩. Benefits / কেন করা হয়?
+Critical system settings সুরক্ষিত থাকে।
+Users ভুল করে গুরুত্বপূর্ণ registry entry modify করতে পারে না।
+Malware বা unauthorized user registry change করে system compromise করার সুযোগ কমে যায়।
+Domain environment-এ সব computer-এর configuration stable ও controlled থাকে।
+Troubleshooting এবং system management সহজ হয়।
+
+৪. Real-Life Use Cases
+School/College Computer Labs: Students যাতে registry modify করে system settings change করতে না পারে।
+Corporate Offices: Employees যাতে security settings বা company policies bypass করতে না পারে।
+Banks & Financial Institutions: Sensitive systems-এর configuration protect করার জন্য।
+Government Organizations: Unauthorized system changes প্রতিরোধ করার জন্য।
+Public Kiosks/Cyber Cafes: Users যাতে PC configuration নষ্ট করতে না পারে।
+
+

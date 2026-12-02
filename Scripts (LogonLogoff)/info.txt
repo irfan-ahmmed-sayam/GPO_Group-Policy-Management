@@ -1,0 +1,5 @@
+১) সুবিধা কী হয়েছে:
+লগইন করার সময় এই মেসেজ দেখালে ইউজার সাথে সাথে বুঝতে পারে যে সিস্টেম পলিসি ঠিকভাবে apply হয়েছে এবং পরিবেশটা managed। এতে confusion কমে, security awareness বাড়ে এবং admin এর control আছে সেটা নিশ্চিত হয়। পাশাপাশি সব ইউজারের জন্য একই information দেখায়, তাই consistency থাকে।
+
+২) রিয়াল লাইফে ব্যবহার:
+এটা সাধারণত corporate office, bank, government office এবং school/college lab-এ ব্যবহার হয়। লগইন করার সময় system usage rules, security warning বা policy notice দেখানো হয়। এতে unauthorized use কমে এবং user-দের কাছে system monitored এবং controlled environment হিসেবে থাকে।

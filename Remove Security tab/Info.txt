@@ -1,0 +1,10 @@
+সুবিধা:
+
+User গুরুত্বপূর্ণ Permission পরিবর্তন করতে পারে না।
+File ও Folder-এর Security Settings সুরক্ষিত থাকে।
+Unauthorized Access বা Permission Manipulation প্রতিরোধ করা যায়।
+Administrator-এর নির্ধারিত Security Policy বজায় থাকে।
+
+Real Life Use:
+
+Office, School, Lab, Bank বা Corporate Environment-এ এই Policy ব্যবহার করা হয় যাতে সাধারণ User Security Settings পরিবর্তন করতে না পারে। এর ফলে Data Security বৃদ্ধি পায়, File Permission-এর অপব্যবহার কমে এবং পুরো System-এর Security ও Administration আরও সহজ হয়।
