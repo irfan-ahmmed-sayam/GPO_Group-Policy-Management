@@ -152,4 +152,4 @@ Each topic is documented individually to make the learning process easier to fol
 
 **Project Status:** Ongoing Learning & Documentation
 
-**Environment:** Windows Server | Active Directory | Group Policy Management (GPO)
+**Environment:** Windows Server | Active Directory | Group Policy Management ( GPO )
