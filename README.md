@@ -56,7 +56,7 @@ All practical configurations are performed in an Active Directory Domain Environ
 - Server 2 is configured as a Member Server.
 - Client 1 and Client 2 are joined to the `abc.com` domain.
 - Group Policies are created and managed through Group Policy Management.
-- Domain-linked policies can be applied to the appropriate domain users and computers according to their scope and filtering.
+- Domain-linked policies can be applied to the appropriate domain users and computers according to their scope and filtering .
 
 ---
 
